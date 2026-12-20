@@ -28,9 +28,6 @@ A menu-driven expense tracker that saves every expense to a CSV file, shows tota
 - `python check.py` runs the checks that came with the task.
 - WRITE ONE OR TWO LINES ON WHAT ELSE YOU TESTED BY HAND.
 
-## Screenshots
-
-ADD A SCREENSHOT OF THE MENU (screenshot-menu.png) AND ONE OF THE TOTALS (screenshot.png), EACH WITH A ONE-LINE CAPTION.
 
 ## Sample data
 
